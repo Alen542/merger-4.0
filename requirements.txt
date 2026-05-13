@@ -1,0 +1,5 @@
+pyrofork
+tgcrypto
+python-dotenv
+speedtest-cli
+aiohttp
